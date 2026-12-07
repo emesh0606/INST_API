@@ -1,0 +1,4 @@
+src/INST_API.egg-info/
+src/INST_API/__pycache__/
+*.env
+*.conf
